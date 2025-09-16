@@ -1,0 +1,11 @@
+# Core dependencies for SanitizeAI
+# AI/ML libraries (optional - will fallback to pattern-based if not available)
+openai>=1.0.0
+google-generativeai>=0.5.0
+
+# For enhanced pattern matching
+regex>=2023.0.0
+
+# Development and testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
